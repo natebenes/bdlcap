@@ -2,4 +2,4 @@ module github.com/natebenes/bdlcap
 
 go 1.27.3
 
-require github.com/coder/websocket v1.8.15
+require github.com/coder/websocket v1.8.16
